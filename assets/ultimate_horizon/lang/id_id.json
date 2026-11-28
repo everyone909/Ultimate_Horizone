@@ -1,0 +1,18 @@
+{
+  "ultimate_horizon.options.page": "Umum",
+  "ultimate_horizon.options.scaffold": "Terrain LoD & Cache Chunk",
+  "ultimate_horizon.options.enabled": "Aktifkan Ultimate Horizon",
+  "ultimate_horizon.options.enabled.tooltip": "Merender terrain jarak jauh yang tersimpan dan terus menyimpan chunk yang dimuat Minecraft.",
+  "ultimate_horizon.options.render_distance": "Jarak Render LoD",
+  "ultimate_horizon.options.render_distance.tooltip": "Radius maksimum terrain LoD tersimpan. Ini tidak mengubah jarak render vanilla atau Sodium.",
+  "ultimate_horizon.options.resolution": "Preset Resolusi Chunk",
+  "ultimate_horizon.options.resolution.tooltip": "Low, Medium, High, atau Maximum mengatur jumlah level detail LoD. Preset lebih tinggi mempertahankan detail terrain lebih jauh dan memakai lebih banyak CPU, RAM, serta disk.",
+  "ultimate_horizon.options.resolution.low": "Low",
+  "ultimate_horizon.options.resolution.medium": "Medium",
+  "ultimate_horizon.options.resolution.high": "High",
+  "ultimate_horizon.options.resolution.maximum": "Maximum",
+  "ultimate_horizon.options.worker_threads": "Thread Pekerja",
+  "ultimate_horizon.options.worker_threads.tooltip": "Thread latar belakang untuk perakitan LoD, meshing, dan penulisan cache. Ini tidak mengubah threading Sodium.",
+  "ultimate_horizon.options.chunks": "%s chunk",
+  "ultimate_horizon.options.threads": "%s thread"
+}

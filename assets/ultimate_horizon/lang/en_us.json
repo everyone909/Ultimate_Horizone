@@ -1,0 +1,18 @@
+{
+  "ultimate_horizon.options.page": "General",
+  "ultimate_horizon.options.scaffold": "LoD Terrain & Chunk Cache",
+  "ultimate_horizon.options.enabled": "Enable Ultimate Horizon",
+  "ultimate_horizon.options.enabled.tooltip": "Renders saved distant terrain and continuously caches chunks loaded by Minecraft.",
+  "ultimate_horizon.options.render_distance": "LoD Render Distance",
+  "ultimate_horizon.options.render_distance.tooltip": "Maximum radius for saved LoD terrain. This does not change vanilla or Sodium render distance.",
+  "ultimate_horizon.options.resolution": "Chunk Resolution Preset",
+  "ultimate_horizon.options.resolution.tooltip": "Low, Medium, High, or Maximum controls how many LoD detail levels are generated. Higher presets keep finer terrain at long distances and cost more CPU, RAM, and disk space.",
+  "ultimate_horizon.options.resolution.low": "Low",
+  "ultimate_horizon.options.resolution.medium": "Medium",
+  "ultimate_horizon.options.resolution.high": "High",
+  "ultimate_horizon.options.resolution.maximum": "Maximum",
+  "ultimate_horizon.options.worker_threads": "Worker Threads",
+  "ultimate_horizon.options.worker_threads.tooltip": "Background threads used for LoD assembly, meshing, and cache writes. This does not change Sodium threading.",
+  "ultimate_horizon.options.chunks": "%s chunks",
+  "ultimate_horizon.options.threads": "%s threads"
+}

@@ -1,9 +1,9 @@
 {
     "schemaVersion": 1,
     "id": "ultimate_horizon",
-    "version": "0.1.1-dev",
+    "version": "0.1.9-dev",
     "name": "Ultimate Horizon",
-    "description": "Persistent voxel LoD terrain with automatic loaded-chunk caching, OpenGL 4.0 rendering, and Low/Medium/High/Maximum resolution presets.",
+    "description": "Persistent recursive multi-level voxel LoD terrain with asynchronous chunk caching, bounded GPU resources, frustum-culled OpenGL 3.2 rendering, resolution presets, and a live LoD statistics overlay.",
     "authors": [
         "Fluto_project"
     ],
@@ -22,5 +22,8 @@
         "minecraft": "=1.21.1",
         "java": ">=21",
         "fabric-api": ">=0.116.18+1.21.1"
+    },
+    "suggests": {
+        "sodium": ">=0.6.0"
     }
 }

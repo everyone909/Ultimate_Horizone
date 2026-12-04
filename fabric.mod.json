@@ -1,7 +1,7 @@
 {
     "schemaVersion": 1,
     "id": "ultimate_horizon",
-    "version": "0.1.9-dev",
+    "version": "0.1.23-dev",
     "name": "Ultimate Horizon",
     "description": "Persistent recursive multi-level voxel LoD terrain with asynchronous chunk caching, bounded GPU resources, frustum-culled OpenGL 3.2 rendering, resolution presets, and a live LoD statistics overlay.",
     "authors": [
